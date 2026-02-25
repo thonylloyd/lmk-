@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LoveWorld Music Karaoke</string>
+    <string name="title_activity_main">LoveWorld Music Karaoke</string>
+    <string name="package_name">com.loveworldmusickaraoke.app</string>
+    <string name="custom_url_scheme">com.loveworldmusickaraoke.app</string>
+</resources>
